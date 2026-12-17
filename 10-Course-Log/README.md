@@ -19,6 +19,6 @@ KANT AI 부트캠프 Private LLM 트랙의 과목별 일일 TIL입니다. 폴더
 | [15-LLM-Assignment](15-LLM-Assignment/) | LLM 과제 (프롬프트 엔지니어링 · 데이터 수집 API · LangChain) | 2026.10 ~ |
 | [16-LLMOps](16-LLMOps/) | LLMOps (Langfuse 실행 관측 · 평가 · 운영) | 2026.10 ~ |
 | [17-Fine-Tuning](17-Fine-Tuning/) | 파인튜닝 (학습 전 기준 응답 · SFT · LoRA · QLoRA · DPO) | 2026.11 ~ |
-| [18-AI-Agent](18-AI-Agent/) | AI Agent (에이전트 구조 · Tool Calling · LangGraph · MCP) | 2026.12 ~ |
+| [18-AI-Agent](18-AI-Agent/) | AI Agent (에이전트 구조 · Tool Calling · LangGraph · MCP · 멀티에이전트·A2A) | 2026.12 ~ |
 
 > 08번은 프로젝트 기간이라 [40-Projects](../40-Projects/)로 옮겼습니다.
