@@ -20,6 +20,6 @@ KANT AI 부트캠프 Private LLM 트랙의 과목별 일일 TIL입니다. 폴더
 | [16-LLMOps](16-LLMOps/) | LLMOps (Langfuse 실행 관측 · 평가 · 운영) | 2026.10 ~ |
 | [17-Fine-Tuning](17-Fine-Tuning/) | 파인튜닝 (학습 전 기준 응답 · SFT · LoRA · QLoRA · DPO) | 2026.11 ~ |
 | [18-AI-Agent](18-AI-Agent/) | AI Agent (에이전트 구조 · Tool Calling · LangGraph · MCP · 멀티에이전트·A2A · Human-in-the-Loop · 보안·권한 통제 · 관측·평가·장애 복구) | 2026.12 ~ |
-| [19-Cloud-Infra](19-Cloud-Infra/) | 클라우드 인프라 (WSL 2 · Docker · AWS CLI · EC2 · 리전·권한·비용 통제 · 요청 추적) | 2026.12 ~ |
+| [19-Cloud-Infra](19-Cloud-Infra/) | 클라우드 인프라 (WSL 2 · Docker · AWS CLI · VPC·보안 그룹 · EC2 · Session Manager · 중지·재시작·SHA-256) | 2026.12 ~ |
 
 > 08번은 프로젝트 기간이라 [40-Projects](../40-Projects/)로 옮겼습니다.
